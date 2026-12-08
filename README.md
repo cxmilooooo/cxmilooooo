@@ -25,7 +25,7 @@ Cursos destacados: bases de datos y normalización SQL, sistemas de información
 
 ### 💼 Experiencia
 
-**Risk Consulting Intern · EY** · ago. 2026 – sep. 2026
+**Risk Consulting Intern · EY** ·
 
 • Apoyo en la supervisión de una implementación de SAP ERP para un gobierno regional, revisando entregables de contratistas.
 
